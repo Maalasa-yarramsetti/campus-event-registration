@@ -238,11 +238,3 @@ pytest
 - Real-time Event Updates
 
 ---
-
-## Author
-
-**Mohammed Fahad**
-
-AIML Engineering Student
-
-GitHub: https://github.com/mfahad27
